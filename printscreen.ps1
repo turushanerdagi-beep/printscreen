@@ -145,6 +145,7 @@ public static class PrtSc
         try
         {
             int no = 0;
+            Directory.CreateDirectory(Dir);
             Rectangle b = SystemInformation.VirtualScreen;
             using (Bitmap bmp = new Bitmap(b.Width, b.Height))
             {
