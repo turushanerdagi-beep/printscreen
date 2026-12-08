@@ -3,5 +3,5 @@ powershell -NoProfile -Command "Get-CimInstance Win32_Process | Where-Object { $
 reg add "HKCU\Software\Microsoft\Windows\CurrentVersion\Run" /v ErdagiPrintScreen /t REG_SZ /d "wscript.exe \"%~dp0Baslat.vbs\"" /f
 wscript.exe "%~dp0Baslat.vbs"
 echo.
-echo Kuruldu. PrtSc: Masaustu\EkranGoruntuleri
+echo Kuruldu. PrtSc: Masaustu
 pause

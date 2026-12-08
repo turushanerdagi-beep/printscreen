@@ -11,7 +11,7 @@ PrtSc tuşuna basınca tüm ekranı kaydeden basit Windows aracı.
 ## Kullanım
 
 - **PrtSc** tuşuna basın.
-- Görüntüler `Masaüstü\EkranGoruntuleri` klasörüne `1.png`, `2.png`… diye kaydolur.
+- Görüntüler doğrudan masaüstüne `1.png`, `2.png`… diye kaydolur.
 - Deklanşör sesi çıkar, sağ altta numara ve "Ekran görüntüsü alındı" yazısı görünür.
 - Bilgisayar her açıldığında kendiliğinden çalışır.
 

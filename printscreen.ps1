@@ -1,10 +1,10 @@
-# PrtSc tusunu dinler; basilinca tum ekrani Masaustu\EkranGoruntuleri klasorune PNG kaydeder.
+# PrtSc tusunu dinler; basilinca tum ekrani dogrudan masaustune PNG kaydeder.
 $log = Join-Path $PSScriptRoot 'log.txt'
 try {
 $yeni = $false
 $mutex = New-Object System.Threading.Mutex($true, 'ErdagiPrintScreen', [ref]$yeni)
 if (-not $yeni) { exit }
-$klasor = Join-Path ([Environment]::GetFolderPath('Desktop')) 'EkranGoruntuleri'
+$klasor = [Environment]::GetFolderPath('Desktop')
 Add-Type -ReferencedAssemblies System.Windows.Forms, System.Drawing -TypeDefinition @"
 using System;
 using System.Drawing;
